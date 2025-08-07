@@ -1,0 +1,53 @@
+[
+  {
+    "title": "Classic Chocolate Chip Cookies",
+    "steps": [
+      { "id": 0, "instruction": "Preheat your oven to 350°F (175°C).", "ingredient": null },
+      { "id": 1, "instruction": "Cream together 1 cup (227 g) unsalted butter.", "ingredient": { "name": "Unsalted butter", "amount": 227, "unit": "g" } },
+      { "id": 2, "instruction": "Add ¾ cup (150 g) granulated sugar and mix until fluffy.", "ingredient": { "name": "Granulated sugar", "amount": 150, "unit": "g" } },
+      { "id": 3, "instruction": "Add ¾ cup (150 g) light brown sugar and blend.", "ingredient": { "name": "Light brown sugar", "amount": 150, "unit": "g" } },
+      { "id": 4, "instruction": "Beat in 2 large eggs (100 g total), one at a time.", "ingredient": { "name": "Eggs", "amount": 100, "unit": "g" } },
+      { "id": 5, "instruction": "Stir in 1 tsp (5 g) vanilla extract.", "ingredient": { "name": "Vanilla extract", "amount": 5, "unit": "g" } },
+      { "id": 6, "instruction": "Whisk together 2½ cups (315 g) all-purpose flour, 1 tsp (5 g) baking soda, and ½ tsp (3 g) salt.", "ingredient": { "name": "All-purpose flour", "amount": 315, "unit": "g" } },
+      { "id": 7, "instruction": "Fold in 1¼ cups (225 g) semisweet chocolate chips.", "ingredient": { "name": "Semisweet chocolate chips", "amount": 225, "unit": "g" } },
+      { "id": 8, "instruction": "Drop by rounded tablespoons onto baking sheets and bake 9–11 minutes until golden.", "ingredient": null }
+    ]
+  },
+  {
+    "title": "Simple Banana Bread",
+    "steps": [
+      { "id": 0, "instruction": "Preheat oven to 350°F (175°C) and grease a loaf pan.", "ingredient": null },
+      { "id": 1, "instruction": "Mash 3 medium bananas (300 g).", "ingredient": { "name": "Ripe bananas", "amount": 300, "unit": "g" } },
+      { "id": 2, "instruction": "Stir in ½ cup (115 g) melted unsalted butter.", "ingredient": { "name": "Unsalted butter", "amount": 115, "unit": "g" } },
+      { "id": 3, "instruction": "Mix in 1 cup (200 g) granulated sugar.", "ingredient": { "name": "Granulated sugar", "amount": 200, "unit": "g" } },
+      { "id": 4, "instruction": "Add 1 large beaten egg (50 g).", "ingredient": { "name": "Egg", "amount": 50, "unit": "g" } },
+      { "id": 5, "instruction": "Stir in 1 tsp (5 g) vanilla extract.", "ingredient": { "name": "Vanilla extract", "amount": 5, "unit": "g" } },
+      { "id": 6, "instruction": "Sprinkle in 1 tsp (6 g) baking soda and ½ tsp (4 g) salt.", "ingredient": { "name": "Baking soda & salt", "amount": 10, "unit": "g" } },
+      { "id": 7, "instruction": "Fold in 2 cups (260 g) all-purpose flour.", "ingredient": { "name": "All-purpose flour", "amount": 260, "unit": "g" } },
+      { "id": 8, "instruction": "Pour into pan and bake for 1 hour until a toothpick comes out clean.", "ingredient": null }
+    ]
+  },
+  {
+    "title": "Strawberry Smoothie",
+    "steps": [
+      { "id": 0, "instruction": "Wash and hull 2 cups (250 g) fresh strawberries.", "ingredient": { "name": "Fresh strawberries", "amount": 250, "unit": "g" } },
+      { "id": 1, "instruction": "Peel and slice 1 medium banana (120 g).", "ingredient": { "name": "Banana", "amount": 120, "unit": "g" } },
+      { "id": 2, "instruction": "Add ⅔ cup (150 g) plain Greek yogurt.", "ingredient": { "name": "Plain Greek yogurt", "amount": 150, "unit": "g" } },
+      { "id": 3, "instruction": "Drizzle in 2 Tbsp (30 g) honey.", "ingredient": { "name": "Honey", "amount": 30, "unit": "g" } },
+      { "id": 4, "instruction": "Add 1 cup (100 g) ice cubes.", "ingredient": { "name": "Ice cubes", "amount": 100, "unit": "g" } },
+      { "id": 5, "instruction": "Blend until smooth and serve immediately.", "ingredient": null }
+    ]
+  },
+  {
+    "title": "Edible Cookie Dough",
+    "steps": [
+      { "id": 0, "instruction": "Add 1/4 cup unsalted butter, then cream until smooth.", "ingredient": { "name": "Unsalted butter", "amount": 50, "unit": "g" } },
+      { "id": 1, "instruction": "Add 1/4 cup granulated sugar and mix well.", "ingredient": { "name": "Granulated sugar", "amount": 50, "unit": "g" } },
+      { "id": 2, "instruction": "Add 1/2 tsp  vanilla extract and stir.", "ingredient": { "name": "Vanilla extract", "amount": 2.5, "unit": "g" } },
+      { "id": 3, "instruction": "Stir in 3/4 cups all-purpose flour until smooth.", "ingredient": { "name": "All-purpose flour", "amount": 100, "unit": "g" } },
+      { "id": 4, "instruction": "Fold in 1/3 cup chocolate chips.", "ingredient": { "name": "Chocolate chips", "amount": 50, "unit": "g" } },
+      { "id": 5, "instruction": "Chill dough for 20 minutes before eating.", "ingredient": null },
+      { "id": 5, "instruction": "If you wish to make baked cookies, simply add two eggs to your dough, roll dough into balls, place them on a baking sheet, and bake for 15 minutes at 350°F (175°C).", "ingredient": null }
+    ]
+  }
+]
